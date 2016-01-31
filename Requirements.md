@@ -78,6 +78,9 @@ ex) "Audio Settings menu" would be referenced as UI-1.iii.a OR UI-1.3.1
     2. Leave Game
   9. Feedback Panel
   10. Console
+4. UI Customization
+  1. Move UI elements
+  2. Resize UI elements
 
 #Networking [N]
 1. Lobby
