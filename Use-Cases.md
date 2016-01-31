@@ -1,0 +1,1 @@
+All use cases for Golden Age
