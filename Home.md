@@ -1,5 +1,4 @@
 #Golden Age
-***
 ###Description
 Pirate-themed turn-based strategy game.
 
