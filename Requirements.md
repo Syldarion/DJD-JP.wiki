@@ -148,3 +148,5 @@ ex) "Audio Settings menu" would be referenced as UI-1.iii.a OR UI-1.3.1
     2. NPCs can have an aggressive AI
     3. NPCs can have a passive AI
     4. Ghost Ship???
+  8. Console
+    1. Create console commands
