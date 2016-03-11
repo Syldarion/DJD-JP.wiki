@@ -1,5 +1,3 @@
-Golden Age Use Cases
-
 User Changes Resolution
 
 User Changes Audio Level
