@@ -26,6 +26,4 @@ User Ends Their Turn -- Done
 
 User Gives Feedback
 
-User Enters A Console Command
-
 User Moves A Fleet
