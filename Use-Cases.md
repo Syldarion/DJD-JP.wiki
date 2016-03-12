@@ -22,7 +22,7 @@ User Purchases A Ship At A Port
 
 User Initiates Combat
 
-User Ends Their Turn
+User Ends Their Turn -- Done
 
 User Gives Feedback
 
