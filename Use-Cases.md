@@ -10,7 +10,7 @@ User Changes A Keybind
 
 Host Changes Lobby Map Settings
 
-User Sends A Chat Message
+User Sends A Chat Message -- Done
 
 User Moves A Ship Between Fleets
 
