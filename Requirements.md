@@ -22,12 +22,17 @@ ex) "Audio Settings menu" would be referenced as UI-1.iii.a OR UI-1.3.1
       1. Player can enter their desired username
   2. Join Game menu
     1. Server IP Address
+      1. Player can enter IP of the server to join
     2. Server Password
+      1. Player can enter password of server to join
     3. Player Name
+      1. Player can enter their desired username
   3. Settings menu
     1. Audio Settings menu
       1. General Volume
+        1. Player can use a slider to change the master volume
       2. Music Volume
+        2. Player can use a slider to change the music volume
       3. Sound Effect Volume
     2. Video Settings menu
       1. Fullscreen / Windowed
