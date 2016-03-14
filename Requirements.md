@@ -14,8 +14,12 @@ ex) "Audio Settings menu" would be referenced as UI-1.iii.a OR UI-1.3.1
 1. Main Menu
   1. Host Game menu
     1. Max Player Count
+      1. Host can see current max player count
+      2. Host can increase/decrease max player count using arrows
     2. Server Password
+      1. Host can enter password for the server they are hosting
     3. Player Name
+      1. Player can enter their desired username
   2. Join Game menu
     1. Server IP Address
     2. Server Password
