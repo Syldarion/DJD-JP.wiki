@@ -154,7 +154,12 @@ ex) "Audio Settings menu" would be referenced as UI-1.iii.a OR UI-1.3.1
 #Networking [N]
 1. Lobby
   1. Player information panels instantiated across network
+    1. Player name synced
+    2. Player ping synced
   2. Game settings synced
+    1. Map type synced
+    2. Map size synced
+    3. Game pace synced
   3. Chat messages instantiated across network
   4. Host can start game, putting all clients into game scene
 2. In-Game
@@ -163,8 +168,8 @@ ex) "Audio Settings menu" would be referenced as UI-1.iii.a OR UI-1.3.1
     2. Ship stats synced
     3. Ship position synced
   2. Ports
-    1. Port names updated across all clients
-    2. Port market updated across all clients
+    1. Port names synced
+    2. Port market synced
 
 #Gameplay [G]
 1. Main Menu
