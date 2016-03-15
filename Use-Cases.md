@@ -20,7 +20,7 @@ User Purchases Cargo At A Port
 
 User Purchases A Ship At A Port
 
-User Initiates Combat
+User Initiates Combat --UC006 -- Done
 
 User Ends Their Turn -- Done
 
