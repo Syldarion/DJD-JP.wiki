@@ -16,7 +16,7 @@ User Moves A Ship Between Fleets
 
 User Moves Cargo Between Ships
 
-User Purchases Cargo At A Port
+User Purchases Cargo At A Port -- working on, SA
 
 User Purchases A Ship At A Port
 
@@ -29,3 +29,7 @@ User Ends Their Turn -- Done
 User Gives Feedback
 
 User Moves A Fleet
+
+User Opens Visits the Shop -- Done, SA
+
+User Selects a Ship in the Shop -- Done, SA
