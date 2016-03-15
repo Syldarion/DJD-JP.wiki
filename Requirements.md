@@ -195,17 +195,17 @@ ex) "Audio Settings menu" would be referenced as UI-1.iii.a OR UI-1.3.1
     4. Players can sink ships (for some reason)
     5. Players will lose ships with low morale
   3. Ports
-    1. Clicking a port with a fleet selected will open the shop window
-      a. Dropdown menu in the shop will display a list of ships in the docked fleet
-      b. Clicking the dropdown will display the list of ships
-      c. Clicking a ship in the dropdown will select that ship
-      d. Shop repopulates the fleet resource list to reflect the cargo the selected ship contains
-      e. Players can buy/sell resources, which will be moved to/from the selected ship
-    2. Clicking the shipyard button will display the shipyard panel    
-      a. Players can select which ships to buy/sell in the port shipyard
-      b. Players can buy and sell ships
-    3. Players can hire more crew
-    4. Players can visit tavern to raise crew morale
+    1. Clicking a port with a fleet selected will open the shop window  
+      a. Dropdown menu in the shop will display a list of ships in the docked fleet  
+      b. Clicking the dropdown will display the list of ships  
+      c. Clicking a ship in the dropdown will select that ship  
+      d. Shop repopulates the fleet resource list to reflect the cargo the selected ship contains  
+      e. Players can buy/sell resources, which will be moved to/from the selected ship  
+    2. Clicking the shipyard button will display the shipyard panel  
+      a. Players can select which ships to buy/sell in the port shipyard  
+      b. Players can buy and sell ships  
+    3. Players can hire more crew  
+    4. Players can visit tavern to raise crew morale  
   4. Combat
     1. Players can initiate combat with an enemy fleet
     2. Players can select which ship they want to attack with
