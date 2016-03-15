@@ -22,7 +22,7 @@ User Purchases A Ship At A Port
 
 User Initiates Combat --UC006 -- Done
 
-User Plays out Combat Scene -- UC007 -- Mark
+User Plays out Combat Scene -- UC007 -- Done
 
 User Ends Their Turn -- Done
 
