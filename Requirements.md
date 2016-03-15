@@ -31,55 +31,111 @@ ex) "Audio Settings menu" would be referenced as UI-1.iii.a OR UI-1.3.1
     1. Audio Settings menu
       1. General Volume
         1. Player can use a slider to change the master volume
+        2. Text will show current master volume level
       2. Music Volume
-        2. Player can use a slider to change the music volume
+        1. Player can use a slider to change the music volume
+        2. Text will show current music volume level
       3. Sound Effect Volume
+        1. Player can use a slider to change sound effect volume
+        2. Text will show current sound effect volume level
     2. Video Settings menu
       1. Fullscreen / Windowed
+        1. Button will show current display mode
+        2. Clicking button will switch to other display mode
       2. Resolution
+        1. Dropdown text will show current resolution
+        2. Clicking dropdown will show list of available resolutions
       3. Antialiasing
+        1. Dropdown text will show current antialiasing level
+        2. Clicking dropdown will show list of available antialiasing levels
     3. Gameplay Settings menu
       1. Edge Scroll Sensitivity
+        1. Player can move a slider to change edge scroll sensitivity
+        2. Text will show current sensitivity level
       1. Menu Scroll Sensitivity
+        1. Player can move a slider to change menu scroll sensitivity
+        2. Text will show current sensitivity level
     4. Keybinds Settings menu
+        1. Menu will show list of game commands, paired with their current key binding
+        2. Clicking a key bind will allow player to modify that keybind
   4. About menu
+    1. Menu will show list of game developers
 2. Lobby
   1. Player List
     1. Player Name
+      1. Text will show name of player associated with UI panel
     2. Player Ping
+      1. Text will show the ping of the player to the host
   2. Game Settings
     1. Map Type
+      1. Dropdown will show list of map types
+      2. Host can select map type from list
+      3. Clients will see currently selected map type
     2. Map Size
+      1. Dropdown will show list of map sizes
+      2. Host can select map type from list
+      3. Clients will see currently selected map size
+    3. Game Pace
+      1. Dropdown will show list of game paces
+      2. Host can select game pace from list
+      3. Clients will see currently selected map size
   3. Chat
     1. Sender
+      1. Text will show name of message sender
     2. Message
+      1. Text will show message of the object
+    3. Input field
+      1. Finishing edit will send message to server
   4. Exit Button
 3. In-Game
   1. Player Module
     1. Gold Count
+      1. Text will show total gold count across all owned ships
     2. Ship Count
+      1. Text will show total owned ships
     3. Income Panel
+      1. Menu will show list of sources of resource income
     4. Ship List
+      1. Menu will show list of owned ships
   2. Map Module
     1. Zoom Buttons
+      1. Buttons will allow player to zoom in/out of minimap
     2. Player Blips
+      1. Colored blips will show current position of owned ships
     3. Enemy Blips
+      1. Colored blips will show current position of visible enemy ships
     4. Other Blips
   3. Combat Module
     1. Player Ship List
+      1. List of ships in the fleet player entered combat with
     2. Enemy Ship List
+      1. List of ships in the fleet player entered combat against
     3. Combat Dock
       1. Hit Chance
+        1. Text will show current chance to hit enemy ship
       2. Projected Damage
+        1. Text will show projected damage to enemy ship
       3. Shot Type Selection
+        1. Buttons will allow player to select shot type to use against enemy ship
       4. Initiate Combat Button
+        1. Button will initiate combat against enemy ship
   4. Skill Tree Module
   5. Ship Detail Pane
     1. Ship Name
+      1. Text will show name of ship
     2. Ship Stats (All)
+      1. Text will show used/free cargo space of ship
+      2. Text will show number of cannons on ship
+      3. Text will show speed of ship
+      4. Text will show sail/hull health
   6. Ship Stat Block
     1. Ship Name
+      1. Text will show name of ship
     2. Ship Stats (Health, Speed, Cargo, Cannons)
+      1. Text will show used/free cargo space of ship
+      2. Text will show number of cannons on ship
+      3. Text will show speed of ship
+      4. Text will show sail/hull health
   7. Tooltip
     1. Message
   8. Escape Menu
