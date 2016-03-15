@@ -1,6 +1,6 @@
-User Changes Resolution
+User Changes Resolution -- Done
 
-User Changes Audio Level
+User Changes Audio Level -- Done
 
 User Hosts A Game
 
