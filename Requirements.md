@@ -150,6 +150,9 @@ ex) "Audio Settings menu" would be referenced as UI-1.iii.a OR UI-1.3.1
 4. UI Customization
   1. Move UI elements
   2. Resize UI elements
+  3. Ghost Ship UI
+    1. Text color scheme will become an eerie sea green
+    2. Everything will look more "ghost-like"
 
 #Networking [N]
 1. Lobby
